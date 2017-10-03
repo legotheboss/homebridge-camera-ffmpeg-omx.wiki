@@ -1,5 +1,6 @@
 # Foscam cameras
-Working through RTSP. Model tested:
+Working through RTSP. 
+Models tested:
 - FI9900EP
 
 ## config.json
